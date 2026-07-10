@@ -1,0 +1,13 @@
+{
+  "files": {
+    "main.css": "/tejalmishra/Digital-Clock/static/css/main.1a6ca9b6.css",
+    "main.js": "/tejalmishra/Digital-Clock/static/js/main.f6eac25e.js",
+    "index.html": "/tejalmishra/Digital-Clock/index.html",
+    "main.1a6ca9b6.css.map": "/tejalmishra/Digital-Clock/static/css/main.1a6ca9b6.css.map",
+    "main.f6eac25e.js.map": "/tejalmishra/Digital-Clock/static/js/main.f6eac25e.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.1a6ca9b6.css",
+    "static/js/main.f6eac25e.js"
+  ]
+}
